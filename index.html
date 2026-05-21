@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Anurag Seth | Portfolio</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css"/>
+
+  <!-- GOOGLE FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- FONT AWESOME -->
+  <script
+    src="https://kit.fontawesome.com/4b8b9b0b93.js"
+    crossorigin="anonymous">
+  </script>
+
+</head>
+
+<body>
+
+<!-- =========================================================
+     NAVBAR
+========================================================= -->
+
+<header class="navbar">
+
+  <div class="logo">
+    Anurag <span>Seth</span>
+  </div>
+
+  <nav id="nav-links">
+
+    <a href="index.html">Home</a>
+
+    <a href="about.html">About</a>
+
+    <a href="skills.html">Skills</a>
+
+    <a href="projects.html">Projects</a>
+
+    <a href="contact.html">Contact</a>
+
+  </nav>
+
+  <div class="menu-btn" id="menu-btn">
+    <i class="fas fa-bars"></i>
+  </div>
+
+</header>
+
+<!-- =========================================================
+     HERO SECTION
+========================================================= -->
+
+<section class="hero">
+
+  <!-- LEFT CONTENT -->
+
+  <div class="hero-text">
+
+    <h4>FULL STACK DEVELOPER</h4>
+
+    <h1>
+      Hi, I'm
+      <span>Anurag Seth</span>
+    </h1>
+
+    <h3>
+      MERN Stack Developer & AI Enthusiast
+    </h3>
+
+    <p>
+
+      Full Stack Developer with strong problem-solving
+      and DSA foundation. Built scalable AI-powered
+      applications using MERN stack, REST APIs,
+      authentication systems, and modular architectures.
+
+      Passionate about modern UI/UX,
+      scalable backend systems,
+      and intelligent web applications.
+
+    </p>
+
+    <!-- =========================================
+         HERO ACTION
+    ========================================= -->
+
+    <div class="hero-action">
+
+      <!-- SOCIAL ICONS -->
+
+      <div class="hero-socials">
+
+        <!-- GITHUB -->
+
+        <a
+          href="https://github.com/anuragseth9621"
+          target="_blank"
+        >
+        <img
+        src="https://cdn-icons-png.flaticon.com/512/1051/1051377.png"
+        alt="GitHub Icon"
+      >
+        </a>
+
+        <!-- LINKEDIN -->
+
+        <a
+          href="https://linkedin.com/in/anurag-seth2778"
+          target="_blank"
+        >
+        <img
+        src="https://cdn-icons-png.flaticon.com/512/3536/3536505.png"
+        alt="LinkedIn Icon"
+      >
+        </a>
+
+        <!-- EMAIL -->
+
+        <a
+          href="mailto:anuragseth9621@gmail.com"
+        >
+        <img
+        src="https://cdn-icons-png.flaticon.com/512/5968/5968534.png"
+        alt="Email Icon"
+      >
+        </a>
+
+      </div>
+
+      <!-- PROJECT BUTTON -->
+
+      <a
+        href="projects.html"
+        class="project-btn"
+      >
+
+        <i class="fas fa-rocket"></i>
+
+        View Projects
+
+      </a>
+
+    </div>
+
+  </div>
+
+  <!-- RIGHT IMAGE -->
+
+  <div class="hero-image">
+
+    <img
+      src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200&auto=format&fit=crop"
+      alt="Developer Workspace"
+    >
+
+  </div>
+
+</section>
+
+<!-- =========================================================
+     SERVICES SECTION
+========================================================= -->
+
+<section class="services">
+
+  <div class="section-title">
+
+    <span>MY SERVICES</span>
+
+    <h2>What I Do?</h2>
+
+    <p>
+
+      I build scalable full stack applications,
+      responsive user interfaces,
+      AI-powered systems,
+      and optimized backend architectures.
+
+    </p>
+
+  </div>
+
+  <div class="service-grid">
+
+    <!-- FRONTEND -->
+
+    <div class="card">
+
+      <i class="fas fa-code"></i>
+
+      <h3>Frontend Development</h3>
+
+      <p>
+
+        Modern responsive UI development using
+        React.js, HTML5, CSS3, JavaScript,
+        animations, and premium UI/UX design.
+
+      </p>
+
+    </div>
+
+    <!-- BACKEND -->
+
+    <div class="card">
+
+      <i class="fas fa-server"></i>
+
+      <h3>Backend Development</h3>
+
+      <p>
+
+        Scalable backend systems using
+        Node.js, Express.js,
+        authentication,
+        REST APIs,
+        and secure server architecture.
+
+      </p>
+
+    </div>
+
+    <!-- DATABASE -->
+
+    <div class="card">
+
+      <i class="fas fa-database"></i>
+
+      <h3>Database Systems</h3>
+
+      <p>
+
+        Optimized MongoDB and SQL database
+        design with secure schema structures,
+        performance optimization,
+        and cloud integrations.
+
+      </p>
+
+    </div>
+
+    <!-- AI -->
+
+    <div class="card">
+
+      <i class="fas fa-robot"></i>
+
+      <h3>AI Applications</h3>
+
+      <p>
+
+        AI-powered applications integrating
+        OpenAI APIs,
+        automation systems,
+        multilingual support,
+        and smart assistants.
+
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer>
+
+  <p>
+
+    © 2026 Anurag Seth • Full Stack Developer Portfolio
+
+  </p>
+
+</footer>
+
+<!-- =========================================================
+     MOBILE MENU SCRIPT
+========================================================= -->
+
+<script>
+
+const menuBtn = document.getElementById('menu-btn');
+
+const navLinks = document.getElementById('nav-links');
+
+menuBtn.onclick = () => {
+
+  navLinks.classList.toggle('active');
+
+};
+
+</script>
+
+</body>
+</html>
